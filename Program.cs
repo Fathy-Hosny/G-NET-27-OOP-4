@@ -1,4 +1,6 @@
-﻿namespace Assignment04
+﻿using Assignment04.Movie_Ticket;
+
+namespace Assignment04
 {
     internal class Program
     {
@@ -46,6 +48,33 @@
             // virtual is used in the parent class to indicate
             // and override is used in child class to indicate this method is overriding the parent method
             // base is used child class to call the parent method
+
+            #endregion
+
+
+
+
+            #region Part02
+
+           
+            
+
+            Cinema myCinema = new Cinema();
+            myCinema.Open();
+
+           
+            StandardTicket t1 = new StandardTicket(1, "Inception", 14, "A-5");
+            t1.SetPrice(150);
+
+            VIPTicket t2 = new VIPTicket(2, "Avengers", 15, true, 50);
+            t2.SetPrice(200);
+
+            myCinema.AddTicket(t1);
+            myCinema.AddTicket(t2);
+            myCinema.PrintAllTickets();
+
+            myCinema.Close();
+
 
             #endregion
         }
