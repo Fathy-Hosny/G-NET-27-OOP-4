@@ -30,7 +30,24 @@
             // Method overloading is when you have multiple methods with the same name but different parameters 
             // Method overriding is when you have a method in a child class that has the same name and parameters as a method in the parent class
 
-            #endregion 
+            #endregion
+
+
+            #region Question03_Part01
+
+            /*
+             
+              What keywords are used for Method Overriding? 
+            What does each one mean ?
+             
+             */
+
+            // The keywords used for meyjod Overriding are virtaul , override and base
+            // virtual is used in the parent class to indicate
+            // and override is used in child class to indicate this method is overriding the parent method
+            // base is used child class to call the parent method
+
+            #endregion
         }
     }
 }
